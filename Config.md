@@ -45,7 +45,7 @@ c:gold => the source
 
 #### Examples:
 ```
-// The ["",""] part of the examples are json5 syntax. These are not necessary for the config screen, where just the raw filter-modifier can be used
+// The ["",""] part of the examples are json5 syntax. These are not necessary for the config screen entry, where just the raw modifier can be used
 
 // Blacklist everything
 [".*"]

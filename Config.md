@@ -34,6 +34,14 @@ If there's no black-/whitelist prefix, the filter will default to blacklisting.
 
 #### Examples:
 ```
+// The ["",""] part of the examples are json5 syntax. These are not necessary for the config screen, where just the raw filter-modifier can be used
+
+// Blacklist everything
+[".*"]
+
+// Blacklist everything from the biomes_o_plenty mod
+["-biomes_o_plenty:.*"]
+
 // Blacklist tag c:gold
 ["-#c:gold"]
 

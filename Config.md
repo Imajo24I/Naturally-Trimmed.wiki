@@ -2,15 +2,18 @@
 
 ## Config Entries
 
-### Trim Material Filter List / `material_filters`
+### Trim Material Filter / `material_filters`
 
-This is a list of filters, which can be used to specify which trim materials are allowed.
+The filter is a list of modifiers, which can be used to filter out specific trim materials from being used.
 
-- Each filter can apply to zero, one or more trim materials
-- Each filter can either be blacklisting or whitelisting a trim material
-- Multiple filters can apply to the same trim material
-  - If this is the case, the first/top filter will take precedence (first-match wins)
+- Each modifier can apply to zero, one or more trim materials
+- Each modifier can either be blacklisting or whitelisting a trim material
+- Multiple modifiers can influence the same trim material
+  - If this is the case, the first/top in the list modifier will take precedence (first-match wins)
 - By default, every trim material is whitelisted
+
+When a trim material is blacklisted, it will no longer be considered by the mod for random trims.
+When a trim material is whitelisted, it will be considered and potentially used by the mod for random trims.
 
 A filter can either be a regex pattern, or a minecraft tag.
 If filter contents is lead by a `#` (e.g. `#c:gold`), the filter will be interpreted as a minecraft tag. If there's no `#`, the filter will be interpreted as a regex pattern.

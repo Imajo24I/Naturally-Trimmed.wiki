@@ -8,6 +8,7 @@ Its a lot of text if explained thoroughly like here, but in the end its quite si
 
 The filter is a list of modifiers, which can be used to filter out specific trim materials from being used.
 
+#### Rules
 - Each modifier can apply to zero, one or more trim materials
 - Each modifier can either be blacklisting or whitelisting a trim material
 - Multiple modifiers can influence the same trim material
@@ -17,19 +18,22 @@ The filter is a list of modifiers, which can be used to filter out specific trim
 When a trim material is blacklisted, it will no longer be considered by the mod for random trims.\
 When a trim material is whitelisted, it will be considered and potentially used by the mod for random trims.
 
+#### Modifier Syntax
 A modifier consists of the source and a bit of meta-data.
 The source is either a regex pattern, or minecraft tag.
 
-The meta-data are the optional prefixes: `+`, `-`, `#`.
+Regex patterns allow you to do very advanced text search matching, meanwhile minecraft tags allow you to use the pre-existing minecraft tags.
 
+The meta-data are these optional prefixes: `+`, `-`, `#`.
 
+A `#` before the source, marks the source as a minecraft tag. The `#` is essentially an identifier to differentiate between regex patterns and minecraft tags. 
 
 If filter contents is lead by a `#` (e.g. `#c:gold`), the filter will be interpreted as a minecraft tag. If there's no `#`, the filter will be interpreted as a regex pattern.
 
 You can specify whether a filter will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix to the filter.
 If there's no black-/whitelist prefix, the filter will default to blacklisting.
 
-Examples:
+#### Examples:
 ```
 // Blacklist tag c:gold
 ["-#c:gold"]

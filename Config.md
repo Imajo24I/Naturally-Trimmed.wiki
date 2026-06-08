@@ -64,4 +64,4 @@ c:gold => the source
 ```
 
 ### Trim Pattern Filter / `pattern_filter`
-The same as .. but for trim patterns
+The same as [Trim Material Filter](#trim-material-filter--material_filter) but for trim patterns

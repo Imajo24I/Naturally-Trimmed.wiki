@@ -10,7 +10,7 @@ The filter is a list of modifiers, which can be used to filter out specific trim
 
 #### Rules
 - Each modifier can apply to zero, one or more trim materials
-- Each modifier can either be blacklisting or whitelisting a trim material
+- Each modifier can either be whitelisting or blacklisting a trim material (`+`/`-`)
 - Multiple modifiers can influence the same trim material
   - If this is the case, the first/top in the list modifier will take precedence (first-match wins)
 - By default, every trim material is whitelisted
@@ -26,9 +26,8 @@ Regex patterns allow you to do very advanced text search matching, meanwhile min
 
 The meta-data are these optional prefixes: `+`, `-`, `#`.
 
-A `#` before the source, marks the source as a minecraft tag. The `#` is essentially an identifier to differentiate between regex patterns and minecraft tags. 
-
-If filter contents is lead by a `#` (e.g. `#c:gold`), the filter will be interpreted as a minecraft tag. If there's no `#`, the filter will be interpreted as a regex pattern.
+A `#` before the source, marks the source as a minecraft tag. The `#` is essentially an identifier to differentiate between regex patterns and minecraft tags.\
+If there's no `#`, the source will be interpreted as a regex pattern. If there is, it will be interpreted as a regex pattern.
 
 You can specify whether a filter will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix to the filter.
 If there's no black-/whitelist prefix, the filter will default to blacklisting.

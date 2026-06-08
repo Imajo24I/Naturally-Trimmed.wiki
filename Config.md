@@ -23,7 +23,7 @@ Examples:
 // Blacklist tag c:gold
 ["-#c:gold"]
 
-// Blacklist everything but tag c:gold ("." matches everything)
+// Blacklist everything but tag c:gold (regex pattern '.*' matches everything)
 ["+#c:gold", "-.*"]
 
 // Blacklist just diamond through a c:gold_and_diamond and c:gold tags

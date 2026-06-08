@@ -9,6 +9,9 @@ Don't be afraid to open an issue if there are any questions about this.
 
 The filter is a list of modifiers, which can be used to filter out specific trim materials from being used.
 
+Other than mod customization, this can also be used as to concisely filter no-texture trims, when the texture_validation_filtering isn't available.
+For more info about missing-texture trims, see the mods description.
+
 #### Rules
 - Each modifier can apply to zero, one or more trim materials
 - Each modifier can either be whitelisting or blacklisting a trim material (`+`/`-`)

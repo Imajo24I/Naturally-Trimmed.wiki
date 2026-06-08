@@ -2,7 +2,7 @@
 
 ## Config Entries
 
-### Trim Material Filter / `material_filters`
+### Trim Material Filter / `material_filter`
 
 Its a lot of text if explained thoroughly like here, but in the end its quite simple, as can be seen in the examples.\
 Don't be afraid to open an issue if there are any questions about this.
@@ -62,3 +62,6 @@ c:gold => the source
 // Blacklist just diamond through a c:gold_and_diamond and c:gold tags
 ["+#c:gold", "-#c:gold_and_diamond"]
 ```
+
+### Trim Pattern Filter / `pattern_filter`
+The same as .. but for trim patterns

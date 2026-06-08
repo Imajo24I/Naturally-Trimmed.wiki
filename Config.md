@@ -18,3 +18,4 @@ If filter contents is lead by a '#' (e.g. '#c:gold'), the filter will be interpr
 You can specify whether a filter will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix to the filter.
 If there's no black-/whitelist prefix, the filter will default to blacklisting.
 
+Examples:

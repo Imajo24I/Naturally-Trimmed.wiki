@@ -4,7 +4,7 @@
 
 ### Trim Material Filter List / `material_filters`
 
-This is a list of filters, which can be used to specify which trim materials can be chosen by the mod.
+This is a list of filters, which can be used to specify which trim materials are allowed.
 
 - Each filter can apply to zero, one or more trim materials
 - Each filter can either be blacklisting or whitelisting a trim material

@@ -30,8 +30,18 @@ The meta-data are these optional prefixes: `+`, `-`, `#`.
 A `#` before the source, marks the source as a minecraft tag. The `#` is essentially an identifier to differentiate between regex patterns and minecraft tags.\
 If there's no `#`, the source will be interpreted as a regex pattern. If there is, it will be interpreted as a regex pattern.
 
-You can specify whether a filter will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix to the filter.
+You can specify whether a modifier will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix before the source.
 If there's no black-/whitelist prefix, the filter will default to blacklisting.
+
+The `+`/`-` prefixes must come before the `#` prefix, otherwise it will be an invalid modifier.
+
+```
+-#c:gold
+
+- => meta-data prefix to specify that the modifier should blacklist
+# => meta-data prefix to specify that the source is a minecraft tag
+c:gold => the source
+```
 
 #### Examples:
 ```

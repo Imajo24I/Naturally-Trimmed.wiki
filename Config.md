@@ -19,3 +19,11 @@ You can specify whether a filter will be blacklisting or whitelisting, by adding
 If there's no black-/whitelist prefix, the filter will default to blacklisting.
 
 Examples:
+// Blacklist tag c:gold
+["-#c:gold"]
+
+// Blacklist everything but tag c:gold ("." matches everything)
+["+#c:gold", "-.*"]
+
+// Blacklist just diamond through a c:gold_and_diamond and c:gold tags
+["+#c:gold", "-#c:gold_and_diamond"]

@@ -12,7 +12,7 @@ The filter is a list of modifiers, which can be used to filter out specific trim
   - If this is the case, the first/top in the list modifier will take precedence (first-match wins)
 - By default, every trim material is whitelisted
 
-When a trim material is blacklisted, it will no longer be considered by the mod for random trims.
+When a trim material is blacklisted, it will no longer be considered by the mod for random trims.\
 When a trim material is whitelisted, it will be considered and potentially used by the mod for random trims.
 
 A filter can either be a regex pattern, or a minecraft tag.

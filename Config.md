@@ -4,7 +4,8 @@
 
 ### Trim Material Filter / `material_filters`
 
-Its a lot of text if explained thoroughly like here, but in the end its quite simple, as can be seen in the examples.
+Its a lot of text if explained thoroughly like here, but in the end its quite simple, as can be seen in the examples.\
+Don't be afraid to open an issue if there are any questions about this.
 
 The filter is a list of modifiers, which can be used to filter out specific trim materials from being used.
 

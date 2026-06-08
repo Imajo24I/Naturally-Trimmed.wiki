@@ -13,7 +13,7 @@ This is a list of filters, which can be used to specify which trim materials are
 - By default, every trim material is whitelisted
 
 A filter can either be a regex pattern, or a minecraft tag.
-If filter contents is lead by a '#' (e.g. '#c:gold'), the filter will be interpreted as a minecraft tag. If there's no `#`, the filter will be interpreted as a regex pattern.
+If filter contents is lead by a `#` (e.g. `#c:gold`), the filter will be interpreted as a minecraft tag. If there's no `#`, the filter will be interpreted as a regex pattern.
 
 You can specify whether a filter will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix to the filter.
 If there's no black-/whitelist prefix, the filter will default to blacklisting.

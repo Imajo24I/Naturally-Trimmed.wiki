@@ -31,7 +31,7 @@ Regex patterns allow you to do very advanced text search matching, meanwhile min
 The meta-data are these optional prefixes: `+`, `-`, `#`.
 
 A `#` before the source, marks the source as a minecraft tag. The `#` is essentially an identifier to differentiate between regex patterns and minecraft tags.\
-If there's no `#`, the source will be interpreted as a regex pattern. If there is, it will be interpreted as a regex pattern.
+If there's no `#`, the source will be interpreted as a regex pattern. If there is, it will be interpreted as a minecraft tag.
 
 You can specify whether a modifier will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix before the source.
 If there's no black-/whitelist prefix, the filter will default to blacklisting.

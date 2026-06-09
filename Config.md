@@ -4,13 +4,13 @@
 
 ### Trim Material Filter / `material_filter`
 
-Its a lot of text if explained thoroughly like here, but in the end its quite simple, as can be seen in the examples.\
+It's a lot of text if explained thoroughly like here, but in the end it's relatively simple, as can be seen in the examples.\
 Don't be afraid to open an issue if there are any questions about this.
 
 The filter is a list of modifiers, which can be used to filter out specific trim materials from being used.
 
 Other than mod customization, this can also be used as to concisely filter no-texture trims, when the texture_validation_filtering isn't available.
-For more info about missing-texture trims, see the mods description.
+For more info about missing-texture trims, see the mod's description.
 
 #### Rules
 - Each modifier can apply to zero, one or more trim materials

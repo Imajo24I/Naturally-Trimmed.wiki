@@ -7,23 +7,23 @@
 It's a lot of text if explained thoroughly like here, but in the end it's relatively simple, as can be seen in the examples.\
 Don't be afraid to open an issue if there are any questions about this.
 
-The filter is a list of modifiers, which can be used to filter out specific trim materials from being used.
+The filter is a list of rules, which can be used to filter out specific trim materials from being used.
 
 Other than mod customization, this can also be used as to concisely filter no-texture trims, when the texture_validation_filtering isn't available.
 For more info about missing-texture trims, see the mod's description.
 
 #### Rules
-- Each modifier can apply to zero, one or more trim materials
-- Each modifier can either be whitelisting or blacklisting a trim material (`+`/`-`)
-- Multiple modifiers can influence the same trim material
-  - If this is the case, the first/top in the list modifier will take precedence (first-match wins)
+- Each rule can apply to zero, one or more trim materials
+- Each rule can either be whitelisting or blacklisting a trim material (`+`/`-`)
+- Multiple rules can influence the same trim material
+  - If this is the case, the first/top in the list rule will take precedence (first-match wins)
 - By default, every trim material is whitelisted
 
 When a trim material is blacklisted, it will no longer be considered by the mod for random trims.\
 When a trim material is whitelisted, it will be considered and potentially used by the mod for random trims.
 
-#### Modifier Syntax
-A modifier consists of the source and a bit of meta-data.
+#### Rule Syntax
+A rule consists of the source and a bit of meta-data.
 The source is either a regex pattern, or minecraft tag.
 
 Regex patterns allow you to do very advanced text search matching, meanwhile minecraft tags allow you to use the pre-existing minecraft tags.
@@ -33,22 +33,22 @@ The meta-data are these optional prefixes: `+`, `-`, `#`.
 A `#` before the source, marks the source as a minecraft tag. The `#` is essentially an identifier to differentiate between regex patterns and minecraft tags.\
 If there's no `#`, the source will be interpreted as a regex pattern. If there is, it will be interpreted as a minecraft tag.
 
-You can specify whether a modifier will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix before the source.
+You can specify whether a rule will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix before the source.
 If there's no black-/whitelist prefix, the filter will default to blacklisting.
 
-The `+`/`-` prefixes must come before the `#` prefix, otherwise it will be an invalid modifier.
+The `+`/`-` prefixes must come before the `#` prefix, otherwise it will be an invalid rule.
 
 ```
 -#c:gold
 
-- => meta-data prefix to specify that the modifier should blacklist
+- => meta-data prefix to specify that the rule should blacklist
 # => meta-data prefix to specify that the source is a minecraft tag
 c:gold => the source
 ```
 
 #### Examples:
 ```
-// The ["",""] part of the examples are json5 syntax. These are not necessary for the config screen entry, where just the raw modifier can be used
+// The ["",""] part of the examples are json5 syntax. These are not necessary for the config screen entry, where just the raw rule can be used
 
 // Blacklist everything
 [".*"]

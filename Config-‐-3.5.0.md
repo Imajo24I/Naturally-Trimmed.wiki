@@ -1,3 +1,5 @@
+This page applies to Naturally Trimmed versions ranging from 3.5.0 - latest.
+
 ## Config File and Config Screen
 
 ## Config Entries

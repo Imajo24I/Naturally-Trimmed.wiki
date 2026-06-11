@@ -1,1 +1,1 @@
-ah c 
+- [Home](https://github.com/Imajo24I/Naturally-Trimmed/wiki)

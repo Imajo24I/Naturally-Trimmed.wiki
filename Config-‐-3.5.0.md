@@ -40,6 +40,8 @@ This built-in filtering is preventively filtering against no-texture-trims:
 </details>
 
 ### Trim Material Filter / `material_filter`
+<details>
+<summary>Details</summary>
 
 It's a lot of text if explained thoroughly like here, but in the end it's relatively simple, as can be seen in the examples.\
 Don't be afraid to open an issue if there are any questions about this.
@@ -99,6 +101,11 @@ c:gold => the source
 // Blacklist just diamond through a c:gold_and_diamond and c:gold tags
 ["+#c:gold", "-#c:gold_and_diamond"]
 ```
+</details>
 
 ### Trim Pattern Filter / `pattern_filter`
+<details>
+<summary>Details</summary>
+
 The same as [Trim Material Filter](#trim-material-filter--material_filter) but for trim patterns
+</details>

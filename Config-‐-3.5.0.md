@@ -24,8 +24,9 @@ Config Screen:
 
 ## Config Entries
 
+### Texture Validation Filtering
 <details>
-<summary>Texture Validation Filtering</summary>
+<summary>Details</summary>
 
 Enables filtering trims by checking for the corresponding textures of the trim.
 However, this only works on the client, it will be not be applied on dedicated servers, due to textures not being available on dedicated servers.

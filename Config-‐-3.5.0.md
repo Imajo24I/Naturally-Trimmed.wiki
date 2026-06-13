@@ -2,8 +2,8 @@ This page applies to Naturally Trimmed versions ranging from 3.5.0 - latest.
 
 ## Viewing and Editing the Config
 
-The config can be found either via the config file, or the config screen in minecraft.
-The config file can be found under `.minecraft/config/naturally_trimmed.json5` and uses the json5 format.
+The config can be found either via the config file, or the config screen in minecraft.\
+The config file can be found under `.minecraft/config/naturally_trimmed.json5` and uses the json5 format.\
 The config screen requires YetAnotherConfigLib on all modloaders and additionally ModMenu on Fabric.
 
 Both ways of editing the config have their upsides and downsides:

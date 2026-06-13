@@ -24,7 +24,8 @@ Config Screen:
 
 ## Config Entries
 
-### Texture Validation Filtering
+<details>
+<summary>Texture Validation Filtering</summary>
 
 Enables filtering trims by checking for the corresponding textures of the trim.
 However, this only works on the client, it will be not be applied on dedicated servers, due to textures not being available on dedicated servers.
@@ -35,6 +36,7 @@ When this setting *is* applied (on client + enabled), it will override some buil
 This built-in filtering is preventively filtering against no-texture-trims:
 - Ensure no trim patterns by `elytra_trims` are used (`elytra_trims` adds trim patterns, that are only usable on elytras, into the trim pattern registry)
 - Ensure at least one trim part (either trim material or trim pattern) is vanilla. This helps prevent no-texture trims, as they most often appear when both trim parts are modded / from different mods.
+</details>
 
 ### Trim Material Filter / `material_filter`
 

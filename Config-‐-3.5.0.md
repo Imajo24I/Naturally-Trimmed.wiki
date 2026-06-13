@@ -7,7 +7,7 @@ The config can be found either via the config file, or the config screen in mine
 Most config entries are self-explanatory and don't require much explanation. They are only listed here, though there's a bit more documentation in the descriptions inside the config file/screen.\
 Those that do require some better documentation and explanation will be thoroughly mentioned on this page.
 
-The config file can be found under `.minecraft/config/naturally_trimmed.json5` and uses the json5 format.\
+The config file can be found under `.minecraft/config/naturally_trimmed.json5` and uses the `json5` file format.\
 The config screen requires YetAnotherConfigLib on all modloaders and additionally ModMenu on Fabric.
 
 Both ways of editing the config have their upsides and downsides:

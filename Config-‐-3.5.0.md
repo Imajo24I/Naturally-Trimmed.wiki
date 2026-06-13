@@ -1,6 +1,22 @@
 This page applies to Naturally Trimmed versions ranging from 3.5.0 - latest.
 
-## Config File and Config Screen
+## Viewing and Editing the Config
+
+The config can be found either via the config file, or the config screen in minecraft.
+The config file can be found under `.minecraft/config/naturally_trimmed.json5` and uses the json5 format.
+The config screen requires YetAnotherConfigLib on all modloaders and additionally ModMenu on Fabric.
+
+Both ways of editing the config have their upsides and downsides:
+
+Config File:
+- Contains the `predefined_trims` config entry
+- Doesn't have util buttons like the config screen does
+- Less user-friendly
+
+Config Screen:
+- A lot more user-friendly
+- Has util buttons including validation-buttons for `predefined_trims`, `material_filter` and `pattern_filter`
+- Doesn't contain the `predefined_trims` config entry
 
 ## Config Entries
 

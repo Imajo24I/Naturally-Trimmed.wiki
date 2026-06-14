@@ -56,10 +56,10 @@ Config Screen:
 Enables filtering trims by checking for the corresponding textures of the trim.
 However, this only works on the client, it will be not be applied on dedicated servers, due to textures not being available on dedicated servers.
                 
-TODO: Create and link to a page covering no-texture-trims
+See the Missing-Texture Trims Wiki Page
                 
-When this setting *is* applied (on client + enabled), it will override some built-in filtering (none of the other trim filtering config entries!).
-This built-in filtering is preventively filtering against no-texture-trims:
+When this setting *is* applied (on client + enabled), it will override the precautionary filtering (this is different from the trim filtering config entries!).
+This built-in filtering is precautionarily filtering against no-texture-trims:
 - Ensure no trim patterns by `elytra_trims` are used (`elytra_trims` adds trim patterns, that are only usable on elytras, into the trim pattern registry)
 - Ensure at least one trim part (either trim material or trim pattern) is vanilla. This helps prevent no-texture trims, as they most often appear when both trim parts are modded / from different mods.
 </details>

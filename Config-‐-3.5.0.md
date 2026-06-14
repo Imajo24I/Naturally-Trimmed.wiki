@@ -4,7 +4,7 @@ This page applies to Naturally Trimmed versions ranging from 3.5.0 - latest.
 
 The config can be found either via the config file, or the config screen in minecraft.\
 
-Most config entries are self-explanatory and don't require much explanation. They are only listed here, though there's a bit more documentation in the descriptions inside the config file/screen.\
+Most config entries are self-explanatory and don't require much explanation. They are only listed here, though they are further documented in the descriptions inside the config file/screen.\
 Those that do require some better documentation and explanation will be thoroughly mentioned on this page.
 
 The config file can be found under `.minecraft/config/naturally_trimmed.json5` and uses the `json5` file format.\
@@ -23,6 +23,31 @@ Config Screen:
 - Doesn't contain the `predefined_trims` config entry
 
 ## Config Entries
+
+### List of all config entries
+<details>
+<summary>Details</summary>
+
+- enable_trim_mobs
+- enable_trim_loot_tables
+- enable_trim_trades
+- trim_filtering (category)
+  - texture_validation_filtering
+  - vanilla_only
+  - material_filter
+  - pattern_filter
+- trim_mobs (category)
+  - trim_system
+  - no_trims_chance
+  - trim_chance
+  - predefined_trims
+- trim_loot_tables (category)
+  - trim_chance
+- trim_trades (category)
+  - trim_chance
+  - minLevel
+
+</details>
 
 ### Texture Validation Filtering
 <details>

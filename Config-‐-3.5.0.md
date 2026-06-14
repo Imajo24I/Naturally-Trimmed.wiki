@@ -59,7 +59,7 @@ However, this only works on the client, it will be not be applied on dedicated s
 See the Missing-Texture Trims Wiki Page
                 
 When this setting *is* applied (on client + enabled), it will override the precautionary filtering (this is different from the trim filtering config entries!).
-This built-in filtering is precautionarily filtering against no-texture-trims:
+This built-in filtering is precautionarily filtering against missing-texture trims:
 - Ensure no trim patterns by `elytra_trims` are used (`elytra_trims` adds trim patterns, that are only usable on elytras, into the trim pattern registry)
 - Ensure at least one trim part (either trim material or trim pattern) is vanilla. This helps prevent no-texture trims, as they most often appear when both trim parts are modded / from different mods.
 </details>

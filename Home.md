@@ -19,5 +19,7 @@ To circumvent this, all pages in this wiki are versioned, meaning each have a mo
 This version indicates the lowest mod version accurate to the page. The page is accurate until either the next biggest version of a page with the same name, or until the latest version.
 
 E.g.:
-`Config - 3.5.0` -> Applies to all versions of this mod that are `3.5.0` and later
-`Config - 3.4.5` -> Applies to all versions of this mod from `3.4.5` until `3.5.0`
+```
+"Config - 3.5.0" -> Applies to all versions of this mod that are "3.5.0" and later
+"Config - 3.4.5" -> Applies to all versions of this mod from "3.4.5" until "3.5.0"
+```

@@ -31,7 +31,7 @@ The version attached to a page represents the lowest mod version for which that 
 
 In other words, each page covers a range of mod versions, starting from the version in its title and ending at the next documented version of that page.
 
-E.g.:
+Example:
 ```
 "Config - 3.5.0" -> Applies to version "3.5.0" and all later versions, until a newer "Config" page is created
 "Config - 3.4.5" -> Applies to versions "3.4.5" up to (but not including) "3.5.0"

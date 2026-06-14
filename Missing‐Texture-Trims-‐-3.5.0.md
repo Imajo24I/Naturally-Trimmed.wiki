@@ -11,7 +11,11 @@ Most times, the Missing-Texture Trims appear when a modded trim material is comb
 
 Since this mod randomly picks trims with the default config settings, there's a chance it will pick a missing-texture trim.
 
-This mod avoids this issue in most cases, by filtering the trims the mod can randomly choose:
+## Avoiding this issue
+
+Typically, players don't need to know about this, since the mod will handle almost all cases of missing-texture trims by itself.
+This mod avoids the issue by filtering the trims the mod can randomly choose:
+
 - Texture-Validation filtering:
   The mod checks concretely if the chosen trim is valid, by looking for the trim texture in the texture atlas. This detects missing-texture trims accurately.
   However, due to the texture atlas only being available on the client, this filtering is not available on dedicated servers.
@@ -20,4 +24,4 @@ This mod avoids this issue in most cases, by filtering the trims the mod can ran
   This includes filtering all trim patterns added by elytra trims and ensuring the trim has either a vanilla trim material or a vanilla trim pattern.
 - Configurable filtering:
   The mod contains several config entries to filter usable trims. These config entries are `material_filter`, `pattern_filter` and `vanilla_only`.
-  They allow fine control for the user over usable trims and other than just mod customization, can also be used to finely filter out specific trims that may cause missing-texture trims.
+  They allow fine control for the user over usable trims. If even with the previously mentioned filters missing-texture trims appear, then this can be used to manually filter out these trims.

@@ -8,7 +8,8 @@ This is not finished and there is a lot missing.
 
 ---
 
-This wiki is structured in a versioned approach.
+This wiki is structured in a versioned approach.\
+It is recommended to use the custom sidebar (the lower one) to navigate this wiki.
 
 <details>
 <summary>Background</summary>

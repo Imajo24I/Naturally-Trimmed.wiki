@@ -22,6 +22,7 @@ This mod avoids the issue by filtering the trims the mod can randomly choose:
 - Precautionary filtering:
   If Texture-Validation Filter is not available (either due to being on a dedicated server, or because it is disable via the config setting), the mod will fall back to some precautionary filtering.
   This includes filtering all trim patterns added by elytra trims and ensuring the trim has either a vanilla trim material or a vanilla trim pattern.
+  Also see the Trim-Validation Filtering Section in the Config Wiki Page
 - Configurable filtering:
   The mod contains several config entries to filter usable trims. These config entries are `material_filter`, `pattern_filter` and `vanilla_only`.
   They allow fine control for the user over usable trims. If even with the previously mentioned filters missing-texture trims appear, then this can be used to manually filter out these trims.

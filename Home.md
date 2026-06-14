@@ -12,6 +12,7 @@ This wiki is structured in a versioned approach.
 
 <details>
 <summary>Background</summary>
+
 In the mc modding community, many players and modpacks do not run the latest mc or mod version. As a result, users often continue using older releases that may no longer be actively supported.
 
 With a traditional wiki structure, pages are continuously updated to reflect the latest version of the mod. This can create a problem: older mod versions may still link to the same wiki pages, causing users to see documentation that no longer matches the version they are using.

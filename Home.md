@@ -22,6 +22,7 @@ This can lead to confusion, incorrect configuration, or outdated features appear
 
 <details>
 <summary>How this structure works and is to be read</summary>
+
 Every page in this wiki is associated with a specific mod version.
 The version attached to a page represents the lowest mod version for which that page is accurate. A page remains valid until either:
 

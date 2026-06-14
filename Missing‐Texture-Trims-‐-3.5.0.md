@@ -1,0 +1,1 @@
+This page applies to Naturally Trimmed versions ranging from 3.5.0 - latest.

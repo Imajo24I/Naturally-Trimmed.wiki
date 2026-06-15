@@ -23,7 +23,7 @@ can be used to access the config screen.
 
 Although this mod should work with most other mods, there are two known issues:
 
-- Trims with no texture: This is a rare issue that has been mostly mitigated in a few ways. See the TODO! link to page No-Texture-Trims page
+- Trims with no texture: This is a rare issue that has been mostly mitigated in a few ways. See the [No-Texture-Trims page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Missing%E2%80%90Texture-Trims-%E2%80%90-3.5.0)
 - Some modded mobs aren't trimmed. Due to the way minecraft spawns mobs, some modded mobs may not trigger this mods "execution point".
   These mobs typically have extra equipment. If you find a mob that consistently doesn't get trimmed, even with default mod config settings,
   please create an issue in this github repo, so explicit support can be potentially added

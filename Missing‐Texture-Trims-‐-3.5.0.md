@@ -19,14 +19,14 @@ This mod avoids the issue by filtering the trims the mod can randomly choose:
 
 - Texture-Validation filtering:\
   The mod checks concretely if the chosen trim is valid, by looking for the trim texture in the texture atlas. This detects missing-texture trims accurately.\
-  However, due to the texture atlas only being available on the client, this filtering is not available on dedicated servers.
+  However, due to the texture atlas only being available on the client, this filtering is not available on dedicated servers.\
   See also the documentation about this in the config wiki page
 
 - Precautionary filtering:\
-  If Texture-Validation Filter is not available (either due to being on a dedicated server, or because it is disable via the config setting), the mod will fall back to some precautionary filtering.\
+  If Texture-Validation Filter is not available (either due to being on a dedicated server, or because it is disabled via the config setting), the mod will fall back to some precautionary filtering.\
   This includes filtering all trim patterns added by elytra trims and ensuring the trim has either a vanilla trim material or a vanilla trim pattern.\
   See also the Trim-Validation Filtering Section in the Config Wiki Page
 
 - Configurable filtering:\
   The mod contains several config entries to filter usable trims. These config entries are `material_filter`, `pattern_filter` and `vanilla_only`.\
-  They allow fine control for the user over usable trims. If even with the previously mentioned filters missing-texture trims appear, then this can be used to manually filter out these trims.
+  They allow fine control for the user over usable trims. If even with the previously mentioned filters missing-texture trims appear, then among other use-cases, this can be used to manually filter out these trims.

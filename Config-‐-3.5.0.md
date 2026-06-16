@@ -84,13 +84,13 @@ When a trim material is blacklisted, it will no longer be considered by the mod 
 When a trim material is whitelisted, it will be considered and potentially used by the mod for random trims.
 
 #### Rule Syntax
-A rule consists of the source and a bit of meta-data.
+A rule consists of the source and optional prefixes.
 The source is either a regex pattern, or minecraft tag.
 
 Regex patterns allow you to do very advanced text search matching. They apply to the identifier and test for a full match.\
 Meanwhile minecraft tags allow you to use the pre-existing minecraft tags.
 
-The meta-data are these optional prefixes: `+`, `-`, `#`.
+These are the optional prefixes: `+`, `-`, `#`.
 
 A `#` before the source, marks the source as a minecraft tag. The `#` is essentially an identifier to differentiate between regex patterns and minecraft tags.\
 If there's no `#`, the source will be interpreted as a regex pattern. If there is, it will be interpreted as a minecraft tag.
@@ -103,8 +103,8 @@ The `+`/`-` prefixes must come before the `#` prefix, otherwise it will be an in
 ```
 -#c:gold
 
-- => meta-data prefix to specify that the rule should blacklist
-# => meta-data prefix to specify that the source is a minecraft tag
+- => prefix to specify that the rule should blacklist
+# => prefix to specify that the source is a minecraft tag
 c:gold => the source
 ```
 

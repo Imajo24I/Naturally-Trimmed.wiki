@@ -10,7 +10,7 @@ resulting in a more complete gameplay experience and making armor you find in th
   blacksmiths, bastions or end cities), piglin bartering and more.
 - **Applies armor trims to equipment from villager trades.** All traders, including villagers, wandering traders and modded traders, are supported.
 - Supports trimming tools like pickaxes or sword through
-  either [Trimmable Tools](https://modrinth.com/datapack/trimmable-tools) or [Tool Trims Mod](https://modrinth.com/mod/tool-trims-mod) is installed.
+  either [Trimmable Tools](https://modrinth.com/datapack/trimmable-tools) or [Tool Trims Mod](https://modrinth.com/mod/tool-trims-mod)
 - All features are configurable. See the Config wiki page
 
 ## Dependencies

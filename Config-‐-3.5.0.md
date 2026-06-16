@@ -2,7 +2,7 @@ This page applies to Naturally Trimmed versions ranging from 3.5.0 - latest.
 
 ## Viewing and Editing the Config
 
-The config can be found either via the config file, or the config screen in minecraft.\
+The config can be found either via the config file, or the config screen in minecraft.
 
 Most config entries are self-explanatory and don't require much explanation. They are only listed here, though they are further documented in the descriptions inside the config file/screen.\
 Those that do require some better documentation and explanation will be thoroughly mentioned on this page.

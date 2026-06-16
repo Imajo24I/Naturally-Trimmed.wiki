@@ -2,6 +2,8 @@ This page applies to Naturally Trimmed versions ranging from 3.5.0 - latest.
 
 ## Missing-Texture Trims
 
+First of all, if you aren't already experiencing this issue, you won't need to know about it. The mod has multiple ways in which it prevents this issue from appearing.
+
 Missing-Texture Trims are armor trims, that don't have any valid corresponding texture.\
 This means, when they are applied to an armor piece, the armor piece will also have no texture and will fall back to the missing-textures texture.\
 This texture looks like a 2x2 magenta-black checkerboard.
@@ -13,7 +15,6 @@ Since this mod randomly picks trims with the default config settings, there's a 
 
 ## Avoiding this issue
 
-Typically, players don't need to know about this, since the mod will handle almost all cases of missing-texture trims by itself.
 This mod avoids the issue by filtering the trims the mod can randomly choose:
 
 - Texture-Validation filtering:\

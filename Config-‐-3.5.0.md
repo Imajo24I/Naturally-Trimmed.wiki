@@ -88,7 +88,7 @@ A rule consists of the source and optional prefixes.
 The source is either a regex pattern, or minecraft tag.
 
 Regex patterns allow you to do very advanced text search matching. They apply to the trim material identifier and test for a full match.\
-Meanwhile minecraft tags allow you to use the pre-existing minecraft tags.
+Meanwhile minecraft tags allow you to use the pre-existing minecraft tags. If the tag contains the trim material, the rule will match.
 
 These are the optional prefixes: `+`, `-`, `#`.
 

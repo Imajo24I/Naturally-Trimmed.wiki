@@ -87,7 +87,7 @@ When a trim material is whitelisted, it will be considered and potentially used 
 A rule consists of the source and optional prefixes.
 The source is either a regex pattern, or minecraft tag.
 
-Regex patterns allow you to do very advanced text search matching. They apply to the identifier and test for a full match.\
+Regex patterns allow you to do very advanced text search matching. They apply to the trim material identifier and test for a full match.\
 Meanwhile minecraft tags allow you to use the pre-existing minecraft tags.
 
 These are the optional prefixes: `+`, `-`, `#`.
@@ -96,7 +96,7 @@ A `#` before the source, marks the source as a minecraft tag. The `#` is essenti
 If there's no `#`, the source will be interpreted as a regex pattern. If there is, it will be interpreted as a minecraft tag.
 
 You can specify whether a rule will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix before the source.
-If there's no black-/whitelist prefix, the filter will default to blacklisting.
+While by default all trim materials are whitelisted, if there's no black-/whitelist prefix, the specific filter will default to blacklisting.
 
 The `+`/`-` prefixes must come before the `#` prefix, otherwise it will be an invalid rule.
 

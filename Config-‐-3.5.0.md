@@ -87,7 +87,8 @@ When a trim material is whitelisted, it will be considered and potentially used 
 A rule consists of the source and a bit of meta-data.
 The source is either a regex pattern, or minecraft tag.
 
-Regex patterns allow you to do very advanced text search matching, meanwhile minecraft tags allow you to use the pre-existing minecraft tags.
+Regex patterns allow you to do very advanced text search matching. They apply to the identifier and test for a full match.\
+Meanwhile minecraft tags allow you to use the pre-existing minecraft tags.
 
 The meta-data are these optional prefixes: `+`, `-`, `#`.
 

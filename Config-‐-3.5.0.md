@@ -20,7 +20,7 @@ Config File:
 Config Screen:
 - A lot more user-friendly
 - Has util buttons including validation-buttons for `predefined_trims`, `material_filter` and `pattern_filter`
-- Doesn't contain the `predefined_trims` config entry
+- Doesn't include the `predefined_trims` config entry
 
 ## Config Entries
 

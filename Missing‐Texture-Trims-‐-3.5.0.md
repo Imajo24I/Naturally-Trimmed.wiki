@@ -20,6 +20,7 @@ This mod avoids the issue by filtering the trims the mod can randomly choose:
 - Texture-Validation filtering:\
   The mod checks concretely if the chosen trim is valid, by looking for the trim texture in the texture atlas. This detects missing-texture trims accurately.\
   However, due to the texture atlas only being available on the client, this filtering is not available on dedicated servers.
+  See also the documentation about this in the config wiki page
 
 - Precautionary filtering:\
   If Texture-Validation Filter is not available (either due to being on a dedicated server, or because it is disable via the config setting), the mod will fall back to some precautionary filtering.\

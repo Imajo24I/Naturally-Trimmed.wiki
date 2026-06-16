@@ -77,7 +77,7 @@ The filter is a list of rules, which can be used to filter out specific trim mat
 - Each rule can apply to zero, one or more trim materials
 - Each rule can either be whitelisting or blacklisting a trim material (`+`/`-`)
 - Multiple rules can influence the same trim material
-  - If this is the case, the first/top in the list rule will take precedence (first-match wins)
+  - If multiple rules match the same trim material, the first matching rule takes precedence (first-match wins)
 - By default, every trim material is whitelisted
 
 When a trim material is blacklisted, it will no longer be considered by the mod for random trims.\

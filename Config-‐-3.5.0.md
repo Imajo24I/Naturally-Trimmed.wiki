@@ -124,7 +124,7 @@ c:gold => the source
 // Blacklist everything but tag c:gold (regex pattern '.*' matches everything)
 ["+#c:gold", "-.*"]
 
-// Blacklist just diamond through a c:gold_and_diamond and c:gold tags
+// Blacklist just diamond through a c:gold_and_diamond and a c:gold tag
 ["+#c:gold", "-#c:gold_and_diamond"]
 ```
 </details>

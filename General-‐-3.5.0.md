@@ -11,7 +11,12 @@ resulting in a more complete gameplay experience and making armor you find in th
 - **Applies armor trims to equipment from villager trades.** All traders, including villagers, wandering traders and modded traders, are supported.
 - Supports trimming tools like pickaxes or sword through
   either [Trimmable Tools](https://modrinth.com/datapack/trimmable-tools) or [Tool Trims Mod](https://modrinth.com/mod/tool-trims-mod)
-- All features are configurable. See the Config wiki page
+- All features are configurable. See the [Configuration section](#configuration)
+
+## Configuration
+
+All features of this mod have configuration options.\
+See the [config wiki page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Config-%E2%80%90-3.5.0) for more information.
 
 ## Dependencies
 

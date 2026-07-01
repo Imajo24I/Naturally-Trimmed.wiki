@@ -1,5 +1,5 @@
 This wiki is intended as central user-facing documentation for this project.\
-It is structured in a versioned approach and due to this, it is recommended to use the custom sidebar (the lower one) to navigate this wiki.\
+It is structured in a versioned approach and due to this, it is recommended to use the custom sidebar (the lower one) to navigate this wiki.
 
 <details>
 <summary>Background to the structure</summary>

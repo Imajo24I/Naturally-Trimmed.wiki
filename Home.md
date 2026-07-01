@@ -1,18 +1,8 @@
-Work in Progress centralized documentation for this project.
-Main intention is to centralize config documentation between config screen and config file, since there is a lot of duplication in that area.
-
-# Do not use this for informing yourself about the project!
-
-This is not accurate to the latest release and is being developed for a future release.
-This is not finished and there is a lot missing.
-
----
-
-This wiki is structured in a versioned approach.\
-It is recommended to use the custom sidebar (the lower one) to navigate this wiki.
+This wiki is intended as central user-facing documentation for this project.\
+It is structured in a versioned approach and due to this, it is recommended to use the custom sidebar (the lower one) to navigate this wiki.\
 
 <details>
-<summary>Background</summary>
+<summary>Background to the structure</summary>
 
 In the mc modding community, many players and modpacks do not run the latest mc or mod version. As a result, users often continue using older releases that may no longer be actively supported.
 

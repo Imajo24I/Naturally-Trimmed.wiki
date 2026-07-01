@@ -56,7 +56,7 @@ Config Screen:
 Enables filtering trims by checking for the corresponding textures of the trim.
 However, this only works on the client, it will be not be applied on dedicated servers, due to textures not being available on dedicated servers.
                 
-See the Missing-Texture Trims Wiki Page
+See the [Missing-Texture Trims Page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Missing%E2%80%90Texture-Trims-%E2%80%90-3.5.0)
                 
 When this setting *is* applied (on client + enabled), it will override the precautionary filtering (this is different from the trim filtering config entries!).
 This built-in filtering is precautionarily filtering against missing-texture trims:
@@ -69,7 +69,7 @@ This built-in filtering is precautionarily filtering against missing-texture tri
 <summary>Details</summary>
 
 It's a lot of text if explained thoroughly like here, but in the end it's relatively simple, as can be seen in the examples.\
-Don't be afraid to open an issue if there are any questions about this.
+Feel free to open an issue in this repository if there are any questions about this.
 
 The filter is a list of rules, which can be used to filter out specific trim materials from being used.
 

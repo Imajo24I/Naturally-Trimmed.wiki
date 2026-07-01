@@ -25,10 +25,10 @@ This can lead to confusion, incorrect configuration, or outdated features appear
 <summary>How this structure works and is to be read</summary>
 
 Every page in this wiki is associated with a specific mod version.
-The version attached to a page represents the lowest mod version for which that page is accurate. A page remains valid until either:
+The version attached to a page represents the lowest mod version for which that page is accurate. A page remains valid until:
 
-- A newer version of the same page exists, or
-- The page represents the latest available documentation.
+- A newer version of the same page exists -> The current page is valid up to that newer version
+- No newer version of the same page exists -> The page is valid up to the latest version.
 
 In other words, each page covers a range of mod versions, starting from the version in its title and ending at the next documented version of that page.
 

@@ -1,4 +1,4 @@
-This page applies to Naturally Trimmed versions ranging from 3.5.0 - latest.
+This page applies to Naturally Trimmed versions ranging from 3.6.0 - latest.
 
 ## Viewing and Editing the Config
 
@@ -10,17 +10,7 @@ Those that do require some better documentation and explanation will be thorough
 The config file can be found under `.minecraft/config/naturally_trimmed.json5` and uses the `json5` file format.\
 The config screen requires YetAnotherConfigLib on all modloaders and additionally ModMenu on Fabric.
 
-Both ways of editing the config have their upsides and downsides:
-
-Config File:
-- Contains the `predefined_trims` config entry
-- Doesn't have util buttons like the config screen does
-- Less user-friendly
-
-Config Screen:
-- A lot more user-friendly
-- Has util buttons including validation-buttons for `predefined_trims`, `material_filter` and `pattern_filter`
-- Doesn't include the `predefined_trims` config entry
+Compared to the config file, the config screen has utility buttons and is a lot more user-friendly. However, it doesn't allow viewing and editing the `trimFilter` config entry. This has to instead be done via the config file.
 
 ## Config Entries
 
@@ -28,23 +18,20 @@ Config Screen:
 <details>
 <summary>Details</summary>
 
-- enable_trim_mobs
-- enable_trim_loot_tables
-- enable_trim_trades
-- trim_filtering (category)
-  - texture_validation_filtering
-  - vanilla_only
-  - material_filter
-  - pattern_filter
-- trim_mobs (category)
-  - trim_system
-  - no_trims_chance
-  - trim_chance
-  - predefined_trims
-- trim_loot_tables (category)
-  - trim_chance
-- trim_trades (category)
-  - trim_chance
+- enableTrimMobs
+- enableTrimLootTables
+- enableTrimTrades
+- trimFiltering (category)
+  - missingTextureFiltering
+  - vanillaOnly
+  - trimFilter
+- trimMobs (category)
+  - trimChance
+  - pieceTrimChance
+- trimLootTables (category)
+  - trimChance
+- trimTrades (category)
+  - trimChance
   - minLevel
 
 </details>

@@ -49,7 +49,7 @@ This is an option with three different possible values:
   However, this only works on the client, it won't be applied on dedicated servers, due to textures not being available. Instead, the mod will
 fall back to Precautionary Filtering
 
-- Precautionary Filtering (`PRECAUTIONARY):\
+- Precautionary Filtering (`PRECAUTIONARY`):\
   The benefit of this is availability on dedicated servers and better performance compared to Texture Validation. Drawback is that it potentially filters out valid trims, unnecessarily limiting the amount of trims this mod can use.
     - Ensures no trim patterns by `elytra_trims` are used (`elytra_trims` adds trim patterns, that are only usable on elytras, into the trim pattern registry)
     - Ensures, if neither trim material nor pattern are vanilla, that both are from the same mod. This helps prevent no-texture trims, as they most often appear when both trim parts are from different mods

@@ -36,19 +36,26 @@ Compared to the config file, the config screen has utility buttons and is a lot 
 
 </details>
 
-### Texture Validation Filtering
+### Missing Texture Filtering
 <details>
 <summary>Details</summary>
 
-Enables filtering trims by checking for the corresponding textures of the trim.
-However, this only works on the client, it will be not be applied on dedicated servers, due to textures not being available on dedicated servers.
-                
-See the [Missing-Texture Trims Page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Missing%E2%80%90Texture-Trims-%E2%80%90-3.5.0)
-                
-When this setting *is* applied (on client + enabled), it will override the precautionary filtering (this is different from the trim filtering config entries!).
-This built-in filtering is precautionarily filtering against missing-texture trims:
-- Ensure no trim patterns by `elytra_trims` are used (`elytra_trims` adds trim patterns, that are only usable on elytras, into the trim pattern registry)
-- Ensure at least one trim part (either trim material or trim pattern) is vanilla. This helps prevent no-texture trims, as they most often appear when both trim parts are modded / from different mods.
+See the [Missing-Texture Trims Page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Missing%E2%80%90Texture-Trims-%E2%80%90-3.6.0) for more context.
+This is an option with three different possible values:
+
+- Texture Validation (`TEXTURE_VALIDATION`):\
+  Enables filtering trims by checking for the corresponding textures of the trim.\
+  The benefit of this is that it strictly only filters out trims that will definitely not work.\
+  However, this only works on the client, it won't be applied on dedicated servers, due to textures not being available. Instead, the mod will
+fall back to Precautionary Filtering
+
+- Precautionary Filtering (`PRECAUTIONARY):\
+  The benefit of this is availability on dedicated servers and better performance compared to Texture Validation. Drawback is that it potentially filters out valid trims, unnecessarily limiting the amount of trims this mod can use.
+    - Ensures no trim patterns by `elytra_trims` are used (`elytra_trims` adds trim patterns, that are only usable on elytras, into the trim pattern registry)
+    - Ensures, if neither trim material nor pattern are vanilla, that both are from the same mod. This helps prevent no-texture trims, as they most often appear when both trim parts are from different mods
+
+- None (`NONE`):\
+  No filtering for missing-texture trims is done. Note that the other `trimFiltering` config entries still apply
 </details>
 
 ### Trim Material Filter / `material_filter`

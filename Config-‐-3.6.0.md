@@ -58,7 +58,7 @@ fall back to Precautionary Filtering
   No filtering for missing-texture trims is done. Note that the other `trimFiltering` config entries still apply
 </details>
 
-### Trim Material Filter / `material_filter`
+### Trim Filter / `trimFilter`
 <details>
 <summary>Details</summary>
 
@@ -120,12 +120,4 @@ c:gold => the source
 
 // Blacklist just diamond through a c:gold_and_diamond and a c:gold tag
 ["+#c:gold", "-#c:gold_and_diamond"]
-```
-</details>
-
-### Trim Filter / `trimFilter`
-<details>
-<summary>Details</summary>
-
-
 </details>

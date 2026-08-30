@@ -59,40 +59,42 @@ fall back to Precautionary Filtering
 </details>
 
 ### Trim Filter / `trimFilter`
+
+**TODO!**
+
 <details>
 <summary>Details</summary>
 
 It's a lot of text if explained thoroughly like here, but in the end it's relatively simple, as can be seen in the examples.\
 Feel free to open an issue in this repository if there are any questions about this.
 
-The filter is a list of rules, which can be used to filter out specific trim materials from being used.
+This filter is a list of rules, which the can be configured for many things, as can be seen in the examples.
 
 #### Rules
-- Each rule can apply to zero, one or more trim materials
-- Each rule can either be whitelisting or blacklisting a trim material (`+`/`-`)
-- Multiple rules can influence the same trim material
-  - If multiple rules match the same trim material, the first matching rule takes precedence (first-match wins)
-- By default, every trim material is whitelisted
+- Each rule consists of following data:
+  - Whitelist/Blacklist -> Whether the rule whitelists or blacklists the affected trims
+  - A filter source for the trim material
+  - A filter source for the trim pattern
+- Each filter source can apply to zero, one or more trim materials/patterns
+- Multiple rules are allowed to match the same material
+  -> The first matching rule will take precedence (first-match wins)
+- By default, every trim is whitelisted 
 
-When a trim material is blacklisted, it will no longer be considered by the mod for random trims.\
-When a trim material is whitelisted, it will be considered and potentially used by the mod for random trims.
+When a trim is blacklisted it will no longer be considered by the mod for usage.\
+When a trim is whitelisted, it will be considered and potentially used by the mod.
 
-#### Rule Syntax
-A rule consists of the source and optional prefixes.
-The source is either a regex pattern, or minecraft tag.
+#### Rule syntax
 
-Regex patterns allow you to do very advanced text search matching. They apply to the trim material identifier and test for a full match.\
-Meanwhile minecraft tags allow you to use the pre-existing minecraft tags. If the tag contains the trim material, the rule will match.
-
-These are the optional prefixes: `+`, `-`, `#`.
-
-A `#` before the source, marks the source as a minecraft tag. The `#` is essentially an identifier to differentiate between regex patterns and minecraft tags.\
-If there's no `#`, the source will be interpreted as a regex pattern. If there is, it will be interpreted as a minecraft tag.
-
-You can specify whether a rule will be blacklisting or whitelisting, by adding a `+` (whitelisting) or `-` (blacklisting) prefix before the source.
 While by default all trim materials are whitelisted, if there's no black-/whitelist prefix, the specific filter will default to blacklisting.
 
-The `+`/`-` prefixes must come before the `#` prefix, otherwise it will be an invalid rule.
+#### Filter source Syntax
+The source is either a regex pattern, or minecraft tag.
+
+Regex patterns allow you to do very advanced text search matching. They apply to the trim material/pattern identifier and test for a full match.\
+Meanwhile minecraft tags allow you to use the pre-existing minecraft tags. If the tag contains the trim material/pattern, the rule will match.
+
+A `#` at the start of the source, indicates a minecraft tag. The `#` is essentially an identifier to differentiate between regex patterns and minecraft tags.\
+If there's no `#`, the source will be interpreted as a regex pattern. If there is, it will be interpreted as a minecraft tag.
 
 ```
 -#c:gold

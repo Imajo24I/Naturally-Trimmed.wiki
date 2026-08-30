@@ -36,7 +36,7 @@ Compared to the config file, the config screen has utility buttons and is a lot 
 
 </details>
 
-### Missing Texture Filtering
+### Missing Texture Filtering / `missingTextureFiltering`
 <details>
 <summary>Details</summary>
 

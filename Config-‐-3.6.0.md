@@ -68,24 +68,22 @@ fall back to Precautionary Filtering
 It's a lot of text if explained thoroughly like here, but in the end it's relatively simple, as can be seen in the examples.\
 Feel free to open an issue in this repository if there are any questions about this.
 
-This filter is a list of rules, which the can be configured for many things, as can be seen in the examples.
+This config entry is a filter, that can be used to configure which trims this mod randomly chooses from.
+The filter consists of a list of filter rules.
 
-#### Rules
+#### Filter Rules
 - Each rule consists of following data:
-  - Whitelist/Blacklist -> Whether the rule whitelists or blacklists the affected trims
-  - A filter source for the trim material
-  - A filter source for the trim pattern
-- Each filter source can apply to zero, one or more trim materials/patterns
-- Multiple rules are allowed to match the same material
-  -> The first matching rule will take precedence (first-match wins)
+  - Direction -> Whether the rule whitelists or blacklists the affected trims
+  - Material Source -> Will be matched against the material of the trim
+  - Pattern Source -> Will be matched against the pattern of the trim
+- If both material and pattern source pass, the rule affects the given trim (if no rule before already affects the given trim)
+- Each rule can apply to zero, one or more trim materials/patterns
+- Multiple rules are allowed to match the same trims
+  -> The first matching rule will take precedence
 - By default, every trim is whitelisted 
 
 When a trim is blacklisted it will no longer be considered by the mod for usage.\
 When a trim is whitelisted, it will be considered and potentially used by the mod.
-
-#### Rule syntax
-
-While by default all trim materials are whitelisted, if there's no black-/whitelist prefix, the specific filter will default to blacklisting.
 
 #### Filter source Syntax
 The source is either a regex pattern, or minecraft tag.

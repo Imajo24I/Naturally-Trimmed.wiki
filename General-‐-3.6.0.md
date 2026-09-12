@@ -16,7 +16,7 @@ resulting in a more complete gameplay experience and making armor you find in th
 ## Configuration
 
 All features of this mod have configuration options.\
-See the [config wiki page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Config-%E2%80%90-3.5.0) for more information.
+See the [config wiki page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Config-%E2%80%90-3.6.0) for more information.
 
 ## Dependencies
 
@@ -28,7 +28,7 @@ can be used to access the config screen.
 
 Although this mod should work with most other mods, there are two known issues:
 
-- Trims with no texture: This is a rare issue that has been mostly mitigated in a few ways. See the [No-Texture-Trims page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Missing%E2%80%90Texture-Trims-%E2%80%90-3.5.0)
+- Trims with no texture: This is a very rare issue that only appears under very specific circumstances. See the [Missing-Texture-Trims page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Missing%E2%80%90Texture-Trims-%E2%80%90-3.6.0)
 - Some modded mobs aren't trimmed. Due to the way minecraft spawns mobs, some modded mobs may not trigger this mods "execution point".
   These mobs typically have extra equipment. If you find a mob that consistently doesn't get trimmed, even with default mod config settings,
-  please create an issue in this github repo, so explicit support can be added
+  please create an issue in the projects issue-tracker, so explicit support can be added

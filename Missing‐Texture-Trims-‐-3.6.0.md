@@ -6,23 +6,24 @@ Missing-Texture Trims are armor trims, that don't have any valid corresponding t
 This means, when they are applied to an armor piece, the armor piece will also have no texture and will fall back to the missing-textures texture.\
 This texture looks like a 2x2 magenta-black checkerboard.
 
-Missing-Texture Trims isn't an issue caused by this mod, but it is triggered by this mod.\
-Most times, the Missing-Texture Trims appear when a modded trim material is combined with another mod's trim pattern, though there are some other cases where these trims can appear.
+This is an issue you may see regularly when using this mod under certain conditions.
 
-## Avoiding this issue
+## Typical Circumstances
 
-This mod avoids the issue by filtering the trims the mod can randomly choose:
+This issue typically appears under one of these circumstances:
+- Missing-Texture Filtering is specifically set to `None` ***and*** two separate trim material/-and pattern-adding mods are installed ***and*** both of these aren't explicitly compatible with each other -> The mod already tries to avoid the issue using the mentioned config entry. Setting it to `None` means intentionally disabling built-in ways to avoid the issue
+- Environment is Dedicated Server ***and*** biomes_o_plenty is installed ***and*** another (currently unknown, seemingly not-so popular) 3rd mod is installed -> There are multiple reports that potentially biomes_o_plenty is triggering this issue. However, I've never been able to reproduce this issue, due to a lack of info. I suspect another 3rd mod is at play here. If you encounter this, please create an issue in this projects issue-tracker!
 
-- Texture-Validation filtering:\
-  The mod checks concretely if the chosen trim is valid, by looking for the trim texture in the texture atlas. This detects missing-texture trims accurately.\
-  However, due to the texture atlas only being available on the client, this filtering is not available on dedicated servers.\
-  See also [the Texture-Validation Filtering about this in the config wiki page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Config-%E2%80%90-3.5.0#texture-validation-filtering)
+As can be seen, these circumstances are quite niche and should typically not be a problem. If you *do* encounter the issue, please create an issue in this projects issue-tracker.
 
-- Precautionary filtering:\
-  If the Texture-Validation Filtering is not available (either due to being on a dedicated server, or because it is disabled via the config setting), the mod will fall back to some precautionary filtering.\
-  This includes filtering all trim patterns added by elytra trims and ensuring the trim has either a vanilla trim material or a vanilla trim pattern.\
-  See also [the Trim-Validation Filtering Section in the config wiki page](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Config-%E2%80%90-3.5.0#texture-validation-filtering)
+## How to avoid
 
-- Configurable filtering:\
-  The mod contains several config entries to filter usable trims. These config entries are `material_filter`, `pattern_filter` and `vanilla_only`.\
-  They allow fine control for the user over usable trims. If even with the previously mentioned filters missing-texture trims appear, then among other use-cases, this can be used to manually filter out these trims.
+This mod already avoids this issue in multiple ways:
+
+- **Missing-Texture Filtering:**\
+  Config Entry that specifies which built-in filtering to use, for filtering out missing-texture trims.\
+  [See the documentation about this config entry](https://github.com/Imajo24I/Naturally-Trimmed/wiki/Config-%E2%80%90-3.6.0#missing-texture-filtering--missingtexturefiltering)
+
+- **Further filtering:**\
+  There are several other config entries to filter the trims the mod uses: `trimFilter` and `vanilla_only`.\
+  They allow fine control for you over the trims. If even with the help of missing-texture filtering missing-texture trims appear, then among other use-cases, this can be used to manually filter out these trims.

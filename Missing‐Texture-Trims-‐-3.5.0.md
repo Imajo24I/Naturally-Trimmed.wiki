@@ -1,4 +1,4 @@
-This page applies to Naturally Trimmed versions ranging from 3.5.0 - latest.
+This page only applies to Naturally Trimmed version 3.5.0.
 
 ## Missing-Texture Trims
 

@@ -96,8 +96,8 @@ Whitelisted trims will be considered by the mod for usage, blacklisted ones won'
 #### Filter Source
 A source is either a regex pattern or a minecraft tag:
 
-- Regex Patterns allow you to do advanced text matching - Regex Pattern must match the given material or pattern string in full
-- Minecraft Tags: Allows you to reuse existing (vanilla or modded) minecraft tags. Matches when the given material or pattern contains the tag
+- **Regex Patterns** allow you to do advanced text matching - Regex Pattern must match the given material or pattern string in full
+- **Minecraft Tags** allow you to reuse existing (vanilla or modded) minecraft tags. Matches when the given material or pattern contains the tag
 
 A source starting with `#` is treated as a minecraft tag. A source without is treated as a regex pattern.
 

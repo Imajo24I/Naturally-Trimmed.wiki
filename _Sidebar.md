@@ -1,6 +1,6 @@
 - [Home](https://github.com/Imajo24I/Naturally-Trimmed/wiki)
 
-<details>
+<details open>
 <summary>3.6.0 or later</summary>
 
 - [General](https://github.com/Imajo24I/Naturally-Trimmed/wiki/General-%E2%80%90-3.6.0)
